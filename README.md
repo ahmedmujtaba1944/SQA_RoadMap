@@ -912,6 +912,7 @@ teach what you learn — writing a tutorial is the fastest way to find your own 
 - https://www.nopcommerce.com/en/demo — store + admin, good for permissions testing
 - https://demoqa.com/ — element-by-element practice
 - https://practice.expandtesting.com/ — modern practice suite
+- https://delta-qa.com/playground/ — GoodDeal: full store with required size, promo code and test cards, example tests in 6 languages
 
 ### Practice APIs
 
